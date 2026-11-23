@@ -19,9 +19,11 @@ text) — no copied meme, no open-source image.
 ## Repo
 
 - Intended repo: https://github.com/h05meigames/makefun-meme-agent-goes-rogue
-- Local commit (NOT yet pushed — see blocker below):
-  `cda8a325e049dfd3f8ead41be331459b3f4637d9`
-  "Meme Sprint 3: AI agent cancels ALL the subscriptions"
+- Local commits (NOT yet pushed — see blocker below):
+  - `cda8a325e049dfd3f8ead41be331459b3f4637d9`
+    "Meme Sprint 3: AI agent cancels ALL the subscriptions" (entry files)
+  - `d0bfa785cca3a629ec8568ff332d449333a62e05`
+    "Add HANDOFF.md with image evidence, gate results and repo blocker"
 - Files at that commit: `main.py`, `README.md`, `LICENSE` (MIT),
   `.makefun/owner.json` (exactly `{"wallet":"EeyP4aF8gWBnJdhivSvx1CX1LupmwXguiPKGjAdffKsn"}`)
 - README carries the 3 live make.fun badges for this slug + repo, the bounty
@@ -91,6 +93,6 @@ parent bundles later, as instructed).
 - Do NOT bundle and do NOT submit — parent does bundle + submit after this
   handoff, once the repo exists on GitHub and this HANDOFF.md records the
   final pushed commit SHA.
-- Final commit SHA to submit: `cda8a325e049dfd3f8ead41be331459b3f4637d9`
+- Final commit SHA to submit: `d0bfa785cca3a629ec8568ff332d449333a62e05`
   (unchanged unless a later commit is made; check HANDOFF.md's retry-loop
   section for any update).
