@@ -93,6 +93,6 @@ parent bundles later, as instructed).
 - Do NOT bundle and do NOT submit — parent does bundle + submit after this
   handoff, once the repo exists on GitHub and this HANDOFF.md records the
   final pushed commit SHA.
-- Final commit SHA to submit: `d0bfa785cca3a629ec8568ff332d449333a62e05`
-  (unchanged unless a later commit is made; check HANDOFF.md's retry-loop
-  section for any update).
+- Final commit SHA to submit: the HEAD that the retry loop pushes — the loop
+  appends the exact pushed SHA in the "Repo created by retry loop" section
+  of this file. Do not submit an older SHA.
